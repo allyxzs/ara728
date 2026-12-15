@@ -1,0 +1,22 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Testes, demo e gráfico
+        run: |
+          chmod +x bin/ara728
+          ./bin/ara728 --version
+          node --test tests/*.test.ts
+          ./bin/ara728 demo
+          ./bin/ara728 analisar exemplo/fatura.csv
+          ./bin/ara728 grafico /tmp/ara728-grafico.svg
+          diff assets/grafico.svg /tmp/ara728-grafico.svg
+          ./bin/ara728 exemplo > /tmp/ara728-exemplo.csv
+          diff exemplo/fatura.csv /tmp/ara728-exemplo.csv
