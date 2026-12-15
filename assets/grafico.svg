@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
+<rect width="820" height="460" fill="#12241b"/>
+<text x="36" y="44" font-family="Georgia,serif" font-size="25" fill="#f0e2c4">ARA 728 Custos de Nuvem — R$ 13.822,99 em 14 dias</text>
+<text x="36" y="93" font-family="Georgia,serif" font-size="16" fill="#d8c491">computacao</text>
+<rect x="210" y="76" width="430.0" height="22" fill="#c9a227"/>
+<text x="652.0" y="93" font-family="Georgia,serif" font-size="15" fill="#f0e2c4">R$ 6.126,97 (44,3%)</text>
+<text x="36" y="127" font-family="Georgia,serif" font-size="16" fill="#d8c491">banco</text>
+<rect x="210" y="110" width="318.7" height="22" fill="#2e6b4f"/>
+<text x="540.7" y="127" font-family="Georgia,serif" font-size="15" fill="#f0e2c4">R$ 4.541,11 (32,9%)</text>
+<text x="36" y="161" font-family="Georgia,serif" font-size="16" fill="#d8c491">rede</text>
+<rect x="210" y="144" width="94.8" height="22" fill="#7a4a21"/>
+<text x="316.8" y="161" font-family="Georgia,serif" font-size="15" fill="#f0e2c4">R$ 1.351,15 (9,8%)</text>
+<text x="36" y="195" font-family="Georgia,serif" font-size="16" fill="#d8c491">armazenamento</text>
+<rect x="210" y="178" width="64.5" height="22" fill="#33526e"/>
+<text x="286.5" y="195" font-family="Georgia,serif" font-size="15" fill="#f0e2c4">R$ 918,42 (6,6%)</text>
+<text x="36" y="229" font-family="Georgia,serif" font-size="16" fill="#d8c491">observabilidade</text>
+<rect x="210" y="212" width="50.4" height="22" fill="#6e3350"/>
+<text x="272.4" y="229" font-family="Georgia,serif" font-size="15" fill="#f0e2c4">R$ 718,00 (5,2%)</text>
+<text x="36" y="263" font-family="Georgia,serif" font-size="16" fill="#d8c491">filas</text>
+<rect x="210" y="246" width="11.7" height="22" fill="#4a5d23"/>
+<text x="233.7" y="263" font-family="Georgia,serif" font-size="15" fill="#f0e2c4">R$ 167,34 (1,2%)</text>
+<text x="36" y="324" font-family="Georgia,serif" font-size="16" fill="#d8c491">custo por dia</text>
+<rect x="40.0" y="362.7" width="45.4" height="47.3" fill="#c9a227"/>
+<rect x="91.4" y="362.1" width="45.4" height="47.9" fill="#c9a227"/>
+<rect x="142.9" y="362.3" width="45.4" height="47.7" fill="#c9a227"/>
+<rect x="194.3" y="362.4" width="45.4" height="47.6" fill="#c9a227"/>
+<rect x="245.7" y="362.7" width="45.4" height="47.3" fill="#c9a227"/>
+<rect x="297.1" y="371.2" width="45.4" height="38.8" fill="#c9a227"/>
+<rect x="348.6" y="370.7" width="45.4" height="39.3" fill="#c9a227"/>
+<rect x="400.0" y="362.3" width="45.4" height="47.7" fill="#c9a227"/>
+<rect x="451.4" y="362.4" width="45.4" height="47.6" fill="#c9a227"/>
+<rect x="502.9" y="362.7" width="45.4" height="47.3" fill="#c9a227"/>
+<rect x="554.3" y="338.0" width="45.4" height="72.0" fill="#b3402e"/>
+<rect x="605.7" y="362.1" width="45.4" height="47.9" fill="#c9a227"/>
+<rect x="657.1" y="370.9" width="45.4" height="39.1" fill="#c9a227"/>
+<rect x="708.6" y="371.0" width="45.4" height="39.0" fill="#c9a227"/>
+<text x="36" y="446" font-family="Georgia,serif" font-size="15" fill="#9ab8a4">ocioso R$ 2.447,75 · projeção 30 dias R$ 29.620,69</text>
+</svg>
